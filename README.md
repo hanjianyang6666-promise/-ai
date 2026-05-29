@@ -745,7 +745,7 @@ openskills --version
 
 OpenSkills 支持直接从 GitHub 仓库安装 Skills，并自动放入默认目录（一般为项目内 `./.claude/skills/`），Cursor 会自动从 `.claude/skills/`（以及 `.cursor/skills/`）发现 skills 并加载
 
-下面以两个上游仓库为例展示 Skills 的安装方式：
+下面以上游仓库为例展示 Skills 的安装方式：
 
 ```bash
 # research 相关：zechenzhangAGI/AI-research-SKILLs
@@ -753,6 +753,9 @@ npx openskills install zechenzhangAGI/AI-research-SKILLs
 
 # Anthropic 官方 skills
 npx openskills install anthropics/skills
+
+# 去 AI 味 / humanizer
+npx openskills install blader/humanizer
 ```
 
 执行后 OpenSkills 会弹出交互式选择（勾选需要的 Skill 即可，默认全部安装）
